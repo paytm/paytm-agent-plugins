@@ -4,9 +4,9 @@
   "description": "Paytm Payment Gateway skills for Cursor: JS Checkout, webhooks, refunds, and SDK integration patterns for Indian commerce. Skills only — no MCP.",
   "author": {
     "name": "Paytm Payments Services Ltd",
-    "email": "developer@paytmpayments.com"
+    "email": "agentic.team@paytmpayments.com"
   },
-  "homepage": "https://developer.paytmpayments.com",
+  "homepage": "https://www.paytmpayments.com/",
   "logo": "https://assetscdn1.paytm.com/images/wap/production/20261103/1793687514571.png",
   "license": "MIT",
   "keywords": [
